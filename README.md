@@ -1,4 +1,4 @@
-# game-issues
+# Posh.Games Feedback
 
 Bug reports and feature requests for the games on [posh.games](https://posh.games).
 
