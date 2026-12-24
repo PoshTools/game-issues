@@ -14,6 +14,7 @@ Each game has its own label. Add it to your issue so it reaches the right place,
 | Bad Golfers | `bad-golfers` | [Bug](https://github.com/PoshTools/game-issues/issues/new?labels=bug,bad-golfers) | [Feature](https://github.com/PoshTools/game-issues/issues/new?labels=enhancement,bad-golfers) |
 | Rubblewake | `rubblewake` | [Bug](https://github.com/PoshTools/game-issues/issues/new?labels=bug,rubblewake) | [Feature](https://github.com/PoshTools/game-issues/issues/new?labels=enhancement,rubblewake) |
 | Cabin Craft | `cabin-craft` | [Bug](https://github.com/PoshTools/game-issues/issues/new?labels=bug,cabin-craft) | [Feature](https://github.com/PoshTools/game-issues/issues/new?labels=enhancement,cabin-craft) |
+| Posh Playmat | `posh-playmat` | [Bug](https://github.com/PoshTools/game-issues/issues/new?labels=bug,posh-playmat) | [Feature](https://github.com/PoshTools/game-issues/issues/new?labels=enhancement,posh-playmat) |
 
 Browse open issues for a game by clicking its label on the [issues page](https://github.com/PoshTools/game-issues/issues).
 
